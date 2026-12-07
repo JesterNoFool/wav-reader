@@ -167,7 +167,7 @@ void read_format(FILE *fcnp)
     numBytes = fread(&bitsPerSample,sizeof(short),1,fcnp);
     chunkSize = chunkSize - 2;
     
-    printf("Bits / sample: %hu.\n",bitsPerSample);
+    printf("Bits / sample / channel: %hu.\n",bitsPerSample);
     
     if((bitsPerSample/8*numChan)!=bytePerBloc)
     {
